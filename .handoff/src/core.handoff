@@ -1,4 +1,4 @@
-# HAP 0.3 scope:src/core rev:1 session:s_KQ7D5VSFF0WQZJXB5HYHT5PX5S base:fa3dd68286f6a151f362ec94130968f696c3d6ed updated:2026-11-24T06:06:36Z
+# HAP 0.4 scope:src/core rev:2 session:s_KQ7D5VSFF0WQZJXB5HYHT5PX5S base:fa3dd68286f6a151f362ec94130968f696c3d6ed updated:2026-12-01T06:31:04Z
 
 [KERNEL]
 DECISION	DW5230RQY	ARCH	-	CardManifest keeps four generics; trial detail shapes are narrowed inside each card, never a fifth generic	adr=docs/decisions/0002-four-generics.md	anchor=src/core/cardContract.ts@80614709	revisit_when=event:cross_card_detail_aggregation	why=the kernel never consumes details, so a fifth generic buys nothing and forces empty declarations on cards without analytics

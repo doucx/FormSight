@@ -1,4 +1,4 @@
-# HAP 0.3 scope:src/storage rev:4 session:s_32TJZ07EM93D4WTTFN4GZK6EM6 base:7dae3daf10ae49a324e5f8420e1ac5b3fafe4a58 updated:2026-11-24T07:17:26Z
+# HAP 0.4 scope:src/storage rev:5 session:s_32TJZ07EM93D4WTTFN4GZK6EM6 base:7dae3daf10ae49a324e5f8420e1ac5b3fafe4a58 updated:2026-12-01T06:31:04Z
 
 [KERNEL]
 DECISION	D8PACVF7H	PERF	-	trial writes update records, daily_summaries, and user_profiles in one transaction, and dashboards never scan records	anchor=src/storage/db/queries.ts#saveTrialRecord@723ca2fe	revisit_when=dashboard_p95_ms > 200	why=reading 100k+ rows deserializes on the main thread; the cost moves to write time where it is O(1)
